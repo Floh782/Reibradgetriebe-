@@ -1,0 +1,69 @@
+!DOCTYPE html>
+<html lang="de"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Reibgetriebe – Quiz</title>
+<style>
+:root{--bg:#f6f8f6;--card:#fff;--tx:#1d2a22;--mut:#5a6a60;--g:#3f7a52;--dk:#2f6b45;--bd:#cfe0d4;--ok:#2f7d4a;--okb:#e1f3e6;--no:#b5472f;--nob:#f9e4de;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#121a15;--card:#1a251e;--tx:#e8f0ea;--mut:#9fb2a5;--g:#6fb487;--bd:#2d4535;--ok:#6fc48a;--okb:#1d3a27;--no:#e08a72;--nob:#3d2018}}
+:root[data-theme="dark"]{--bg:#121a15;--card:#1a251e;--tx:#e8f0ea;--mut:#9fb2a5;--g:#6fb487;--bd:#2d4535;--ok:#6fc48a;--okb:#1d3a27;--no:#e08a72;--nob:#3d2018}
+html{scroll-padding-top:env(safe-area-inset-top,0px)}*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--tx);font:17px/1.5 Georgia,"Times New Roman",serif}
+.wrap{max-width:640px;margin:0 auto;padding:20px 16px 48px}
+h1{margin:0 0 4px;font-size:28px;color:var(--g)}.sub{color:var(--mut);margin:0 0 16px;font-size:15px}
+.bar{height:6px;background:var(--bd);border-radius:3px;overflow:hidden;margin-bottom:6px}.bar i{display:block;height:100%;background:var(--g);width:0;transition:width .3s}
+.meta{display:flex;justify-content:space-between;color:var(--mut);font:13px system-ui,sans-serif;margin-bottom:12px}
+.card{background:var(--card);border:1.5px solid var(--bd);border-radius:14px;padding:18px}
+.q{font-weight:bold;font-size:19px;margin:0 0 14px}
+.opt{display:block;width:100%;text-align:left;font:inherit;color:var(--tx);background:var(--card);border:1.5px solid var(--bd);border-radius:10px;padding:11px 14px;margin:8px 0;cursor:pointer}
+.opt:active{border-color:var(--g)}.opt.ok{background:var(--okb);border-color:var(--ok)}.opt.no{background:var(--nob);border-color:var(--no)}
+.opt:disabled{cursor:default;color:var(--tx);opacity:1}
+.fb{margin-top:12px;padding:10px 12px;border-radius:10px;font-size:15px;background:var(--okb);border-left:4px solid var(--ok)}.fb.bad{background:var(--nob);border-color:var(--no)}
+.btn{margin-top:14px;font:600 16px system-ui,sans-serif;background:var(--dk);color:#fff;border:0;border-radius:10px;padding:12px 20px;cursor:pointer;width:100%}
+.score{font-size:46px;font-weight:bold;color:var(--g);text-align:center;margin:6px 0}.c{text-align:center}
+.rev{margin:10px 0;padding:10px 12px;border:1.5px solid var(--bd);border-radius:10px;font-size:15px}.rev b{display:block}
+.hide{display:none}
+</style></head><body><div class="wrap">
+<h1>Reibgetriebe-Quiz</h1><p class="sub">15 Fragen zu deiner Mindmap</p>
+<div id="app"></div></div>
+<script>
+var Q=[
+["Wodurch werden Drehmoment und Drehzahl bei einem Reibgetriebe übertragen?",["Reibschluss zwischen zwei sich berührenden Wälzkörpern","Ineinandergreifende Zähne","Magnetische Kräfte","Verschweißte Kontaktflächen"],0,"Die Übertragung erfolgt durch Reibschluss zwischen zwei sich berührenden Wälzkörpern."],
+["Was bestimmt die maximal übertragbare Last?","Die Normalkraft","Die Farbe der Reibräder","Die Wellenlänge","Die Umgebungstemperatur"],
+["Was tritt bei Überlastung auf?","Gleitschlupf","Elastischer Schlupf","Formschluss","Stufenloser Betrieb"],
+["Welche Reibräder werden bei parallelen Wellen eingesetzt?","Zylindrische Reibräder","Kegel-Reibgetriebe","Toroidgetriebe","Planscheiben-Reibgetriebe"],
+["Welche Achsen verbindet ein Kegel-Reibgetriebe?","Sich schneidende Achsen","Nur parallele Achsen","Nur senkrechte Achsen","Achsen, die sich nie berühren"],
+["Wie wird die Übersetzung beim Schwenkkugel-Variator geändert?","Durch Verstellen der Neigung der Kugeln zwischen zwei Scheiben","Durch Wechseln der Zahnräder","Durch Verschieben eines Bandes","Durch Erhöhen der Schmierung"],
+["Welches Getriebe nutzt ein Band zwischen verstellbaren Kegelscheiben?","Kegelscheiben-Umschlingungsgetriebe","Toroidgetriebe","Zylindrische Reibräder","Planscheiben-Reibgetriebe"],
+["Wie verändert sich beim Planscheiben-Reibgetriebe das Übersetzungsverhältnis?","Ein Reibrad verschiebt sich radial auf einer ebenen Scheibe","Zwei Kegel werden gegeneinander verdreht","Das Band wird gespannt","Das Öl wird erhitzt"],
+["Welche Materialpaarung erhöht den Reibwert bei einfachen Antrieben wie Förderbändern?","Gummi oder Kunststoff auf Metall","Stahl auf Stahl","Keramik auf Keramik","Glas auf Holz"],
+["Wofür werden keramische Werkstoffe in Reibgetrieben eingesetzt?","In Hochleistungsgetrieben zur Verschleißminderung","Für einfache Spielzeugantriebe","Um den Schlupf zu erhöhen","Als Ersatz für das Öl"],
+["Was passiert mit Traktionsöl im Kontaktspalt unter hohem Druck?","Es wird fest","Es verdampft","Es wird dünnflüssiger","Es verbrennt"],
+["Warum arbeiten Reibgetriebe sehr leise?","Es greifen keine Zähne ineinander","Sie drehen sich nie schnell","Sie laufen immer im Vakuum","Sie haben keine Lager"],
+["Wie schützt ein Reibgetriebe vor mechanischen Schäden bei einer Blockade der Abtriebsseite?","Das Getriebe rutscht durch","Es schaltet automatisch ab","Die Wellen brechen sofort","Es erhöht die Normalkraft"],
+["Welche Folge haben die erforderlichen Anpresskräfte?","Hohe Belastung der Wellenlagerung","Geringere Wärmeentwicklung","Niedrigerer Verschleiß","Höhere Geräuschlosigkeit"],
+["Wofür wird der Reibradantrieb beim Plattenspieler genutzt?","Zur Entkopplung von Motorvibrationen vom Plattenteller","Für besonders hohe Drehmomente","Zur Stromerzeugung","Zum Kühlen des Tonabnehmers"]
+];
+// Fragen mit Kurzform: [Frage, Optionen..., richtig = erste Option]; Erklärungen aus der Mindmap
+var E={1:"Die Normalkraft, mit der die Reibräder gegeneinander gedrückt werden, bestimmt die maximal übertragbare Last.",2:"Ein geringer elastischer Schlupf ist immer vorhanden, bei Überlastung tritt Gleitschlupf ein.",3:"Zylindrische Reibräder werden bei parallelen Wellen eingesetzt, ähnlich wie Stirnräder.",4:"Kegel-Reibgetriebe ermöglichen die Kraftübertragung zwischen sich schneidenden Achsen.",5:"Beim Schwenkkugel-Variator ändert das Verstellen der Neigung der Kugeln zwischen zwei Scheiben die Übersetzung.",6:"Das Kegelscheiben-Umschlingungsgetriebe ist aus der Automobiltechnik bekannt (z. B. Multitronic).",7:"Beim Planscheiben-Reibgetriebe verschiebt sich ein Reibrad radial auf einer ebenen Scheibe.",8:"Gummi oder Kunststoff auf Metall erhöht den Reibwert und wird häufig bei einfachen Antrieben genutzt.",9:"Keramische Werkstoffe finden in spezialisierten Hochleistungsgetrieben Einsatz, um Verschleiß zu mindern.",10:"Spezielle Traktionsöle werden im Kontaktspalt unter hohem Druck fest und verbessern so die Kraftübertragung bei gleichzeitiger Kühlung.",11:"Da keine Zähne ineinandergreifen, laufen Reibgetriebe sehr leise und vibrationsarm.",12:"Bei einer Blockade der Abtriebsseite rutscht das Getriebe durch, das ist ein Überlastschutz.",13:"Die erforderlichen Anpresskräfte belasten die Wellenlagerung stark.",14:"Der Reibradantrieb entkoppelt Motorvibrationen vom Plattenteller."};
+var items=Q.map(function(q,i){var o=q[1].constructor===Array?q[1]:q.slice(1);var corr=q[1].constructor===Array?q[1][q[2]]:q[1];return{q:q[0],opts:o.slice(),a:corr,e:q[3]||E[i]||""}});
+var app=document.getElementById('app'),idx=0,score=0,wrong=[],order=[];
+function sh(a){a=a.slice();for(var i=a.length-1;i>0;i--){var j=Math.floor(Math.random()*(i+1));var t=a[i];a[i]=a[j];a[j]=t}return a}
+function start(){idx=0;score=0;wrong=[];order=sh(items.map(function(_,i){return i}));show()}
+function show(){var it=items[order[idx]],o=sh(it.opts),n=items.length;
+ app.innerHTML='<div class="bar"><i style="width:'+(idx/n*100)+'%"></i></div><div class="meta"><span>Frage '+(idx+1)+' von '+n+'</span><span>Punkte: '+score+'</span></div><div class="card"><p class="q"></p><div id="o"></div><div id="f"></div></div>';
+ app.querySelector('.q').textContent=it.q;var box=document.getElementById('o');
+ o.forEach(function(t){var b=document.createElement('button');b.className='opt';b.textContent=t;b.onclick=function(){pick(b,t,it)};box.appendChild(b)})}
+function pick(btn,t,it){var ok=t===it.a;if(ok)score++;else wrong.push(it);
+ document.querySelectorAll('.opt').forEach(function(b){b.disabled=true;if(b.textContent===it.a)b.classList.add('ok')});
+ if(!ok)btn.classList.add('no');
+ var f=document.getElementById('f');f.innerHTML='<div class="fb'+(ok?'':' bad')+'"></div><button class="btn"></button>';
+ f.querySelector('.fb').textContent=(ok?'Richtig! ':'Leider falsch. ')+it.e;
+ var nb=f.querySelector('.btn');nb.textContent=idx+1<items.length?'Weiter':'Ergebnis anzeigen';nb.onclick=function(){idx++;idx<items.length?show():end()};nb.scrollIntoView({block:'nearest'})}
+function end(){var n=items.length,p=Math.round(score/n*100),m=p==100?'Perfekt, du kennst die Mindmap!':p>=70?'Sehr gut!':p>=50?'Solide, schau dir die falschen Fragen nochmal an.':'Lies die Mindmap noch einmal in Ruhe durch.';
+ var h='<div class="bar"><i style="width:100%"></i></div><div class="card"><div class="c">Dein Ergebnis</div><div class="score">'+score+' / '+n+'</div><p class="c">'+m+'</p>';
+ if(wrong.length){h+='<h3>Zum Wiederholen</h3>';wrong.forEach(function(w){h+='<div class="rev"><b></b><span></span></div>'})}
+ h+='<button class="btn">Nochmal spielen</button></div>';app.innerHTML=h;
+ var r=app.querySelectorAll('.rev');wrong.forEach(function(w,i){r[i].querySelector('b').textContent=w.q;r[i].querySelector('span').textContent=w.e});
+ app.querySelector('.btn').onclick=start}
+start();
+</script></body></html>
